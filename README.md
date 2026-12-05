@@ -1,4 +1,4 @@
-# Привет! Я Python Backend-разработчик 👋
+# Привет! Я Python-разработчик 👋
 
 ![Анимированная плата](assets/board.svg)
 
@@ -11,7 +11,7 @@
 
 ---
 
-### 🚀 Ключевые проекты
+### 🚀 Что внутри
 
 1. **[CFA-kit](https://github.com/GGeo-oeGG/CFA-kit) — Event-driven E-commerce система (9 контейнеров)**
    * **Стек:** FastAPI, SQLAlchemy 2.0 (async), PostgreSQL 17, RabbitMQ 4, Next.js, Streamlit, Nginx, Docker Compose.
